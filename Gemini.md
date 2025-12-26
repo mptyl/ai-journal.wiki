@@ -1,0 +1,1 @@
+Interessante carrellata sull'uso generale di Google Gemini

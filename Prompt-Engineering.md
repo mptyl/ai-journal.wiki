@@ -7,3 +7,6 @@
 [Frontend Design x AICodeKing](https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md)
 
 [GLM 4.7 + KingMode + Frontend Skill](https://www.youtube.com/watch?v=xGIxusdJr0w)
+
+## UI/UX
+[Costruzione di UI in 4 passaggi e 2 Prompts](https://www.youtube.com/watch?v=t1isb-Uin_I)

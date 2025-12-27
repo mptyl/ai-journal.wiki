@@ -24,4 +24,6 @@ https://speedpaint.co/
 
 Video Creation - permette di creare immagini e montarle unendo voce e ottenendo un video perfettamente montat
 
-https://app.pictory.ai/home
+[Pictory](https://app.pictory.ai/home)
+
+[Leonardo.ai](https://leonardo.ai/)

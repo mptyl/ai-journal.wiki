@@ -13,7 +13,8 @@ https://speedpaint.co/
 [SlidesAI](https://www.slidesai.io/it): Progettato per trasformare rapidamente testo in diapositive, generando automaticamente sottotitoli e punti elenco. Si integra con Google Slides e PowerPoint, permettendo di modificare o “rimixare” diapositive, aggiungere immagini tramite AI, accorciare il testo e tradurre in oltre 100 lingue.
 
 [Autoppt](https://autoppt.com/): Crea presentazioni e modelli di alta qualità in pochi istanti, supportando oltre 100 lingue. È noto per la sua velocità e facilità d’uso, perfetto per chi cerca un risultato d’impatto senza perdere tempo in design complicati.
-Plus AI: Si concentra sulla generazione di contenuti assistita dall’AI direttamente all’interno del flusso di lavoro di Google Slides, semplificando la creazione di contenuti per gli utenti Google.
+
+[Plus AI](http://plusai.com): Si concentra sulla generazione di contenuti assistita dall’AI direttamente all’interno del flusso di lavoro di Google Slides, semplificando la creazione di contenuti per gli utenti Google.
 
 [Gamma](https://gamma.app/it): Apprezzato per la creazione di presentazioni pulite e moderne. Genera un design professionale a partire dal testo fornito, rendendolo adatto per contenuti visivamente accattivanti e facili da usare.
 

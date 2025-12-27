@@ -22,7 +22,7 @@ https://speedpaint.co/
 
 ## Video making
 
-Video Creation - permette di creare immagini e montarle unendo voce e ottenendo un video perfettamente montat
+Video Creation - permette di creare immagini e montarle unendo voce e ottenendo un video perfettamente montati
 
 [Pictory](https://app.pictory.ai/home)
 

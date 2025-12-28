@@ -12,3 +12,7 @@
 [Costruzione di UI in 4 passaggi e 2 Prompts](https://www.youtube.com/watch?v=t1isb-Uin_I)
 
 [ebay x Prompts](https://www.ebay.com.au/itm/317689906101)
+
+## Prompt x Infografiche
+
+[Prompt di Peter Yang sui prompt x Nano Banana](https://www.youtube.com/watch?v=hbfrZriq0f8)

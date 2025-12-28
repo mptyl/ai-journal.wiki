@@ -1,0 +1,1 @@
+[Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy/featured)

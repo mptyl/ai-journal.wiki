@@ -16,3 +16,9 @@
 ## Prompt x Infografiche
 
 [Prompt di Peter Yang sui prompt x Nano Banana](https://www.youtube.com/watch?v=hbfrZriq0f8)
+
+[MetaPrompt di Dylan Davis](https://www.youtube.com/watch?v=3ARPOnbZw2U&t=275s)
+
+[Base Prompt di Dylan Davis](https://github.com/D-Squared70/YT-Vid-I-Let-AI-Write-My-Nano-Banana-Pro-Prompts.-Here-s-How./blob/main/base_prompt.md)
+
+[Guida completa a come fare prompt a Nano Banana](https://antigravityide.org/blog/the-complete-guide-to-nano-banana-pro-10-tips-for-professional-asset-production/)

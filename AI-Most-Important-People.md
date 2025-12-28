@@ -2,5 +2,5 @@
 
 [ndrew Ng](https://www.youtube.com/@Deeplearningai)
 
-[Yenn LeCun](@YannLeCunPhD)
+[YannLeCunPhD](https://www.youtube.com/@YannLeCunPhD)
 

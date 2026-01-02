@@ -5,7 +5,7 @@ Ecco cosa è disponibile e come attrezzarti.
 
 ### 1. Skill Open Source già pronte (da scaricare)
 
-Nelle "Awesome Lists" che ti ho citato prima (in particolare quella di **ComposioHQ**), puoi trovare alcune skill orientate al *problem solving* sistemistico:
+Nella raccolta **ComposioHQ**  puoi trovare alcune skill orientate al *problem solving* sistemistico:
 
 * **`root-cause-tracing`**: Questa è forse la più utile per te. È una skill progettata per quando si verifica un errore profondo; istruisce Claude a non tentare fix a caso, ma a risalire lo stack trace o i log fino all'origine.
 * *Dove trovarla:* Cerca in `ComposioHQ/awesome-claude-skills` sotto la sezione "Data & Analysis" o "Systems".

@@ -7,7 +7,7 @@ Ecco cosa è disponibile e come attrezzarti.
 
 Nella raccolta [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) o nella raccolta [Superpower](https://github.com/obra/superpowers) puoi trovare alcune skill orientate al *problem solving* sistemistico:
 
-* [**`root-cause-tracing`**:](skills/systematic-debugging/root-cause-tracing.md) Questa è forse la più utile per te. È una skill progettata per quando si verifica un errore profondo; istruisce Claude a non tentare fix a caso, ma a risalire lo stack trace o i log fino all'origine.
+* **`root-cause-tracing`**: la skill [root-cause-tracing](skills/systematic-debugging/root-cause-tracing.md) Questa è forse la più utile per te. È una skill progettata per quando si verifica un errore profondo; istruisce Claude a non tentare fix a caso, ma a risalire lo stack trace o i log fino all'origine.
 * *Dove trovarla:* Cerca in `ComposioHQ/awesome-claude-skills` sotto la sezione "Data & Analysis" o "Systems".
 
 

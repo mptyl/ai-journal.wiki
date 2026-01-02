@@ -1,4 +1,4 @@
-# Skils x sistemisti# 
+# Skills x sistemisti 
 
 Per compiti sistemistici puri (analisi di log, debug di server Linux, troubleshooting di rete), la situazione è leggermente diversa rispetto allo sviluppo software standard. Non esiste ancora un unico "Sysadmin Bundle" ufficiale, ma ci sono alcune **skill specifiche** create dalla community che puoi scaricare e, soprattutto, questo è uno dei casi d'uso in cui creare la tua skill personalizzata è estremamente potente.
 
